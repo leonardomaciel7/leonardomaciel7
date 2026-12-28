@@ -1,51 +1,32 @@
-<h2 align="left">Hi 👋! My name is Leonardo and I'm a developer/student from Brazil.</h2>
+# Leonardo Maciel
 
-###
+Estudante e desenvolvedor do Brasil, interessado em criar aplicações, aprender novas tecnologias e transformar ideias em projetos funcionais.
 
-<div align="center">
-</div>
+## Sobre mim
 
-###
+- 🎓 Estudante de Desenvolvimento de Sistemas
+- 💻 Desenvolvo projetos de estudo e aplicações web e desktop
+- 🌱 Aprendendo e evoluindo em desenvolvimento de software
+- 📍 Chavantes, São Paulo, Brasil
 
-<img align="right" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExczJ1dzUxc3R5amoyaHM1eGVkZmE0OWcwOGhhZWxwdGpvbTdwemhnZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif"  />
+## Tecnologias e ferramentas
 
-###
+**Linguagens:** C#, Python, PHP, HTML e CSS  
+**Frameworks e plataformas:** React, Flutter e Arduino  
+**Banco de dados:** MySQL  
+**Design:** Canva
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original-wordmark.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="30" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" height="30" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-</div>
+## Projetos em destaque
 
-###
+- [Projeto CRUD](https://github.com/leonardomaciel7/ProjetoCrudLeonardoZ) — projeto em C# com MySQL para praticar operações de cadastro, consulta, atualização e exclusão.
+- [Material de apoio para Desenvolvimento de Sistemas](https://github.com/leonardomaciel7/MaterialDS) — materiais e referências de estudo da área.
+- [AppLoginMaciel13](https://github.com/leonardomaciel7/AppLoginMaciel13) — projeto de aplicação com tela de login.
 
-<div align="left">
-  <a href="https://www.instagram.com/leonardomzx/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://mail.google.com/mail/u/0/#sent?compose=CllgCJvmXxqCTBKqRLTTXDGFVhxdHSBMZZPCcGQdhnPFTFmwdsddLHWgQVTHwksJsmvcNwwCqLq" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
+## Contato
 
-###
+- [Instagram](https://www.instagram.com/leonardomzx/)
+- [GitHub](https://github.com/leonardomaciel7)
 
-<br clear="both">
+---
 
-<img src="https://raw.githubusercontent.com/leonardomaciel7/leonardomaciel7/output/snake.svg" alt="Snake animation" />
-
-###
+*Este perfil reúne meus estudos, experimentos e projetos em desenvolvimento.*
