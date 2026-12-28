@@ -41,6 +41,22 @@
 
 ## 🚀 Projetos em destaque
 
+<table>
+  <tr>
+    <td>
+      <h3>🍽️ RECREAT — meu TCC</h3>
+      <p>Desenvolvi o RECREAT para aproximar estudantes dos vendedores da escola. No app, dá para encontrar pontos de venda no mapa, conhecer os cardápios, organizar pedidos com retirada agendada e acompanhar a conversa com o vendedor.</p>
+      <p><strong>Feito com:</strong><br>
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native">
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+      </p>
+      <p><a href="https://github.com/leonardomaciel7/RECREAT">👉 Conheça o projeto e veja o manual técnico</a></p>
+    </td>
+  </tr>
+</table>
+
 - [Projeto CRUD](https://github.com/leonardomaciel7/ProjetoCrudLeonardoZ) — projeto em C# com MySQL para praticar operações de cadastro, consulta, atualização e exclusão.
 - [Material de apoio para Desenvolvimento de Sistemas](https://github.com/leonardomaciel7/MaterialDS) — materiais e referências de estudo da área.
 - [AppLoginMaciel13](https://github.com/leonardomaciel7/AppLoginMaciel13) — projeto de aplicação com tela de login.
