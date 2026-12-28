@@ -1,32 +1,52 @@
-# Leonardo Maciel
+<h1 align="center">
+  Olá, eu sou Leonardo Maciel
+  <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="38" alt="Personagem animado de desenvolvedor">
+</h1>
 
-Estudante e desenvolvedor do Brasil, interessado em criar aplicações, aprender novas tecnologias e transformar ideias em projetos funcionais.
+<p align="center">Desenvolvedor de Sistemas • Chavantes, SP, Brasil</p>
 
-## Sobre mim
+---
 
-- 🎓 Estudante de Desenvolvimento de Sistemas
-- 💻 Desenvolvo projetos de estudo e aplicações web e desktop
-- 🌱 Aprendendo e evoluindo em desenvolvimento de software
+## 👨‍💻 Sobre mim
+
+- 🎓 Formado no ensino médio técnico em **Desenvolvimento de Sistemas**
+- 💻 Tenho conhecimentos em várias linguagens de programação e tecnologias
+- 🌱 Sigo aprendendo e criando projetos para desenvolver minhas habilidades
+- 🌍 **Inglês básico** e **espanhol básico**
 - 📍 Chavantes, São Paulo, Brasil
 
-## Tecnologias e ferramentas
+## 📊 Atividade no GitHub
 
-**Linguagens:** C#, Python, PHP, HTML e CSS  
-**Frameworks e plataformas:** React, Flutter e Arduino  
-**Banco de dados:** MySQL  
-**Design:** Canva
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=leonardomaciel7&theme=github-dark&hide_border=true&cache_seconds=86400" alt="Sequência de atividade no GitHub">
+</p>
 
-## Projetos em destaque
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=leonardomaciel7&theme=github-dark&mode=dark" alt="Mapa de contribuições do GitHub">
+</p>
+
+## 🛠️ Linguagens e tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,python,php,html,css,react,flutter,mysql,arduino" alt="C#, Python, PHP, HTML, CSS, React, Flutter, MySQL e Arduino">
+</p>
+
+- **Linguagens:** C#, Python, PHP, HTML e CSS
+- **Web e aplicativos:** React e Flutter
+- **Banco de dados:** MySQL
+- **Plataformas e ferramentas:** Arduino e Canva
+
+## 🚀 Projetos em destaque
 
 - [Projeto CRUD](https://github.com/leonardomaciel7/ProjetoCrudLeonardoZ) — projeto em C# com MySQL para praticar operações de cadastro, consulta, atualização e exclusão.
 - [Material de apoio para Desenvolvimento de Sistemas](https://github.com/leonardomaciel7/MaterialDS) — materiais e referências de estudo da área.
 - [AppLoginMaciel13](https://github.com/leonardomaciel7/AppLoginMaciel13) — projeto de aplicação com tela de login.
 
-## Contato
+## 🤝 Contato
 
-- [Instagram](https://www.instagram.com/leonardomzx/)
-- [GitHub](https://github.com/leonardomaciel7)
+- 📸 [Instagram](https://www.instagram.com/leonardomzx/)
+- 🐙 [GitHub](https://github.com/leonardomaciel7)
 
 ---
 
-*Este perfil reúne meus estudos, experimentos e projetos em desenvolvimento.*
+<p align="center">Obrigado por visitar meu perfil! 🙂</p>
