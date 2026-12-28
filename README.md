@@ -57,10 +57,6 @@
   </tr>
 </table>
 
-- [Projeto CRUD](https://github.com/leonardomaciel7/ProjetoCrudLeonardoZ) — projeto em C# com MySQL para praticar operações de cadastro, consulta, atualização e exclusão.
-- [Material de apoio para Desenvolvimento de Sistemas](https://github.com/leonardomaciel7/MaterialDS) — materiais e referências de estudo da área.
-- [AppLoginMaciel13](https://github.com/leonardomaciel7/AppLoginMaciel13) — projeto de aplicação com tela de login.
-
 ## 🤝 Contato
 
 - 📸 [Instagram](https://www.instagram.com/leonardomzx/)
