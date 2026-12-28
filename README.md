@@ -38,12 +38,12 @@
 - **Banco de dados:** MySQL
 - **Plataformas e ferramentas:** Arduino e Canva
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <table>
   <tr>
     <td>
-      <h3>🍽️ RECREAT — meu TCC</h3>
+      <h3> RECREAT — meu TCC</h3>
       <p>Desenvolvi o RECREAT para aproximar estudantes dos vendedores da escola. No app, dá para encontrar pontos de venda no mapa, conhecer os cardápios, organizar pedidos com retirada agendada e acompanhar a conversa com o vendedor.</p>
       <p><strong>Feito com:</strong><br>
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native">
@@ -51,7 +51,7 @@
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
       </p>
-      <p><a href="https://github.com/leonardomaciel7/RECREAT">👉 Conheça o projeto e veja o manual técnico</a></p>
+      <p><a href="https://github.com/leonardomaciel7/RECREAT"> Conheça o projeto e veja o manual técnico</a></p>
     </td>
   </tr>
 </table>
