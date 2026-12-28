@@ -1,12 +1,11 @@
 <h1 align="center">Olá, eu sou Leonardo Maciel</h1>
 
-<p align="center">Desenvolvedor de Sistemas • Chavantes, SP, Brasil</p>
+<p align="center">Tecnico em Desenvolvimento de Sistemas • Chavantes, SP, Brasil</p>
 
 <p align="center">
   <img src="https://media1.tenor.com/m/H491P3ZD79UAAAAd/kirokaze.gif" width="100%" alt="GIF pixel art de um desenvolvedor descansando diante do computador">
 </p>
 
-<p align="center"><sub>Animação de Kirokaze via Tenor</sub></p>
 
 ---
 
