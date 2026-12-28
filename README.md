@@ -3,7 +3,7 @@
 <p align="center">Tecnico em Desenvolvimento de Sistemas • Chavantes, SP, Brasil</p>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/H491P3ZD79UAAAAd/kirokaze.gif" width="100%" alt="GIF pixel art de um desenvolvedor descansando diante do computador">
+  <img src="https://media1.tenor.com/m/D-e9FNdG31gAAAAd/chill-coding.gif" width="100%" alt="GIF pixel art de uma pessoa programando no computador">
 </p>
 
 
