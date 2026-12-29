@@ -11,11 +11,11 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Formado em **Técnico em Desenvolvimento de Sistemas** pela **Etec de Ipaussu**
-- 💻 Tenho conhecimentos em várias linguagens de programação e tecnologias
-- 🌱 Sigo aprendendo e criando projetos para desenvolver minhas habilidades
-- 🌍 **Inglês básico** e **espanhol básico**
-- 📍 Chavantes, São Paulo, Brasil
+-  Formado em **Técnico em Desenvolvimento de Sistemas** pela **Etec de Ipaussu**
+-  Tenho conhecimentos em várias linguagens de programação e tecnologias
+-  Sigo aprendendo e criando projetos para desenvolver minhas habilidades
+-  **Inglês básico** e **espanhol básico**
+-  Chavantes, São Paulo, Brasil
 
 ## 📊 Atividade no GitHub
 
